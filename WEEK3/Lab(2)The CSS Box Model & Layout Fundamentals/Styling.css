@@ -1,0 +1,46 @@
+.box {
+    width: 100px;
+    padding: 10px;
+    margin: 10px;
+    border: 2px solid;
+    border-radius: 8px;
+}
+
+.red {
+    border-color: red;
+}
+
+.green {
+    border-color: green;
+}
+
+.blue {
+    border-color: blue;
+}
+
+.block {
+    display: block;
+}
+
+.inline {
+    display: inline;
+}
+
+.ib {
+    display: inline-block;
+}
+
+.b1 {
+    width: 200px;
+    padding: 20px;
+    border: 5px solid purple;
+    box-sizing: content-box;
+}
+
+.b2 {
+    width: 200px;
+    padding: 20px;
+    border: 5px solid orange;
+    box-sizing: border-box;
+    margin-top: 10px;
+}
